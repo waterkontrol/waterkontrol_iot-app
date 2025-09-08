@@ -1,0 +1,36 @@
+{
+  "cli": {
+    "version": ">= 16.3.2",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "android": {
+        "buildType": "apk",
+        "distribution": "internal",
+        "autoIncrement": true
+      },
+      "channel": "development"
+    },
+    "preview": {
+      "android": {
+        "buildType": "app-bundle",
+        "distribution": "internal",
+        "autoIncrement": true
+      },
+      "channel": "preview"
+    },
+    "production": {
+      "ios": {
+        "autoIncrement": true
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "rickixav@hotmail.com"
+      }
+    }
+  }
+}
